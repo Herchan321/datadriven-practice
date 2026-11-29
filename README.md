@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/prime_coral_9010), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Batch Records](./practice/python/batch-records) | Python | Medium | 2026-11-29 |
 | [Caesar Shift Check](./practice/python/caesar-shift-check) | Python | Easy | 2026-11-16 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-11-16 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-11-15 |
