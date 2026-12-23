@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/prime_coral_9010), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Column Range](./practice/python/column-range) | Python | Easy | 2026-12-02 |
+| [Opposite Ends](./practice/python/opposite-ends) | Python | Easy | 2026-12-02 |
 | [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-11-29 |
 | [Caesar Shift Check](./practice/python/caesar-shift-check) | Python | Hard | 2026-11-16 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-11-16 |
